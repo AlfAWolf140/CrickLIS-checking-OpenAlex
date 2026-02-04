@@ -1,0 +1,130 @@
+
+================================================================================
+FRANCIS CRICK INSTITUTE DATASETS - OPENALEX CROSS-CHECK REPORT
+================================================================================
+
+Date: 2026-02-04 10:17:38
+
+SUMMARY
+-------
+Total datasets in your system: 526
+Found in OpenAlex: 32 (6.1%)
+Not found in OpenAlex: 494 (93.9%)
+
+MATCH METHODS
+-------------
+DOI: 29 datasets
+Title: 3 datasets
+
+
+TOP 10 MOST CITED DATASETS (Found in OpenAlex)
+-----------------------------------------------
+
+2 citations - Molecular model of a bacterial flagellar motor in situ reveals a “part...
+  OpenAlex: https://openalex.org/W4401873921
+
+1 citations - NSG-adapted reference genome - TRACERx PDX study...
+  OpenAlex: https://openalex.org/W4393576056
+
+1 citations - Zenodo deposit: Ultrasensitive ctDNA detection for preoperative diseas...
+  OpenAlex: https://openalex.org/W4393570521
+
+0 citations - PDB entry 6E7I: Human ppGalNAcT2 I253A/L310A Mutant with EA2 and UDP...
+  OpenAlex: https://openalex.org/W3003705710
+
+0 citations - Protein aggregation and calcium dysregulation are the earliest hallmar...
+  OpenAlex: https://openalex.org/W4393632109
+
+0 citations - Figshare deposit: Upregulation of GALNT7 in prostate cancer modifies O...
+  OpenAlex: https://openalex.org/W4394125581
+
+0 citations - Data and analysis scripts for: Lung adenocarcinoma promotion by air po...
+  OpenAlex: https://openalex.org/W4393511844
+
+0 citations - Structural dynamics in the evolution of SARS-CoV-2 spike glycoprotein ...
+  OpenAlex: https://openalex.org/W4394209377
+
+0 citations - Melanoma PEACE 14 processed data...
+  OpenAlex: https://openalex.org/W4327534016
+
+0 citations - Processed INSDC dataset for MOV analysis...
+  OpenAlex: https://openalex.org/W4393675123
+
+
+DATASETS NOT FOUND IN OPENALEX (494)
+--------------------------------------------------
+
+• Source data for "CDK control pathways integrate cell size and ploidy i...
+  DOI: nan
+
+• Identifying SARS-CoV-2 Antiviral Compounds by Screening for Small Mole...
+  DOI: nan
+
+• Identifying SARS-CoV-2 Antiviral Compounds by Screening for Small Mole...
+  DOI: nan
+
+• Data access statement analysis...
+  DOI: 10.17639/nott.7215
+
+• Researcher attitudes to data sharing 2022...
+  DOI: 10.17639/nott.7214
+
+• Original data for the paper: Characterisation of a cyclic peptide that...
+  DOI: 10.25418/crick.23654325
+
+• Data underpinning fig 2 in Hormone-mediated neural remodeling orchestr...
+  DOI: nan
+
+• Data underpinning figure 1 in Hormone-mediated neural remodeling orche...
+  DOI: 10.25418/crick.c.6706164
+
+• Lipidomics data for: A palmitoyl transferase chemical–genetic system t...
+  DOI: 10.25418/crick.24279541
+
+• Metabolomics data for: A palmitoyl transferase chemical–genetic system...
+  DOI: 10.25418/crick.24279838
+
+• Data for reproducing results from the manuscript "Vitamin B5 supports ...
+  DOI: 10.25418/crick.23925252
+
+• Dataset and code for "Functional specificity of recurrent inhibition i...
+  DOI: 10.25418/crick.23295188
+
+• Data associated with "Cell type-specific expression, regulation and co...
+  DOI: 10.25418/crick.24962133
+
+• Data associated with "Cameron et al. Sister chromatid cohesion establi...
+  DOI: 10.25418/crick.25062113
+
+• PRIDE entry PXD031160: Wild-type and SeMeCo yeast proteomes with micro...
+  DOI: nan
+
+• PRIDE entry PXD033446: Functional crosstalk between the cohesin loader...
+  DOI: nan
+
+• GEO entry GSE197657: Functional crosstalk between the cohesin loader a...
+  DOI: nan
+
+• PRIDE entry PXD036444: Proteomic analysis of cooperating yeast metabol...
+  DOI: nan
+
+• Yeast proteomic response to amino acid mix supplementation...
+  DOI: 10.17632/sd8zthmrk4.1
+
+• PDB entry 6NQT: GalNac-T2 soaked with UDP-sugar...
+  DOI: 10.2210/pdb6NQT/pdb
+
+
+RECOMMENDATIONS
+---------------
+1. For datasets not found in OpenAlex, check if they have proper DOIs registered
+2. Consider depositing missing datasets to repositories indexed by OpenAlex
+3. Verify DOI metadata includes proper institutional affiliations
+4. Some datasets may be too recent to appear in OpenAlex yet
+
+FILES GENERATED
+---------------
+• openalex_crosscheck_results.csv - Detailed results with all matches
+• openalex_crosscheck_report.txt - This summary report
+
+================================================================================
